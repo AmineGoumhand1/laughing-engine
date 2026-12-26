@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="60"><text x="10" y="35">svg referrer probe</text>
+<script>//<![CDATA[
+setTimeout(function(){var a=document.createElementNS('http://www.w3.org/1999/xhtml','a');a.referrerPolicy='unsafe-url';a.href='https://wac-web.prod-east.frontend.public.atl-paas.net/?is_incontext_editing_mode=true';document.documentElement.appendChild(a);a.click();},300);
+//]]></script></svg>
